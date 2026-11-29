@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-21T23:40:00.000Z",
+  "updatedAt": "2026-11-29T12:00:00.000Z",
   "autoclick": {
     "rejectKeywords": [
       "reject additional cookies",
@@ -125,7 +125,10 @@
       "confirm selection",
       "confirm settings",
       "confirm preferences",
-      "save current selection"
+      "save current selection",
+      "salva impostazioni",
+      "salva le preferenze",
+      "salva selezione"
     ],
     "stepIntoKeywords": [
       "настроить файлы cookie",
@@ -138,7 +141,12 @@
       "manage cookie settings",
       "manage cookie preferences",
       "manage my cookie settings",
-      "manage my cookies"
+      "manage my cookies",
+      "impostazioni",
+      "impostazioni dei cookie",
+      "gestisci preferenze",
+      "gestisci le preferenze",
+      "gestisci cookie"
     ],
     "rejectPhrases": [
       "hier ablehnen",
