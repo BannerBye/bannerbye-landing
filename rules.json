@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T11:00:00.000Z",
+  "updatedAt": "2026-12-07T14:51:07.421Z",
   "autoclick": {
     "rejectKeywords": [
       "reject additional cookies",
@@ -162,6 +162,11 @@
       "sslplus.de": {
         "stepIntoKeywords": [
           "cookie einstellungen"
+        ]
+      },
+      "mobile.de": {
+        "stepIntoKeywords": [
+          "einstellungen verwalten"
         ]
       }
     }
