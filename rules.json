@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T14:51:07.421Z",
+  "updatedAt": "2026-12-11T15:01:24.391Z",
   "autoclick": {
     "rejectKeywords": [
       "reject additional cookies",
@@ -167,6 +167,11 @@
       "mobile.de": {
         "stepIntoKeywords": [
           "einstellungen verwalten"
+        ]
+      },
+      "app.straiv.io": {
+        "stepIntoKeywords": [
+          "benachrichtigungseinstellungen"
         ]
       }
     }
