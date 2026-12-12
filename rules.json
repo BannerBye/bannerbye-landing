@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T15:01:24.391Z",
+  "updatedAt": "2026-12-12T13:08:09.000Z",
   "autoclick": {
     "rejectKeywords": [
       "reject additional cookies",
@@ -172,6 +172,11 @@
       "app.straiv.io": {
         "stepIntoKeywords": [
           "benachrichtigungseinstellungen"
+        ]
+      },
+      "botland.com.pl": {
+        "ambiguousKeywords": [
+          "zapisz i zamknij"
         ]
       }
     }
